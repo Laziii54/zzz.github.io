@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../assets/Photos/icon.PNG" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url(../sames.css);
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: black;
+            color: #eaeaea;
+            font-family: regular;
+        }
+
+        .content {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: 52px;
+            font-family: bold;
+            margin-bottom: 40px;
+            letter-spacing: 2px;
+        }
+
+        .contact {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            font-size: 16px;
+        }
+
+        .contact a {
+            color: black !important;
+            text-decoration: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            word-break: break-word;
+        }
+
+        .contact a:hover {
+            transform: translateX(5px);
+        }
+
+        .label {
+            opacity: 0.6;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../works/Current/Current.html">Current</a></li>
+                    <li><a href="../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../Lab/Lab.html">Lab</a></li>
+            <li><a href="../Books/Books.html">Books</a></li>
+            <li><a href="../Press/Press.html">Press</a></li>
+            <li><a href="../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+    <div class="content">
+
+        <h1 class="type-text">Contact</h1>
+
+        <div class="contact">
+
+            <div class="contact-item">
+
+                <div class="label type-text">Email</div>
+
+                <a href="https://mail.google.com/mail/?view=cm&to=mishacharkviani@gmail.com" target="_blank"
+                    class="type-text">
+                    mishacharkviani@gmail.com
+                </a>
+
+                <i class="fa-solid fa-envelope icon"></i>
+
+                </a>
+
+
+
+            </div>
+
+            <div>
+                <div class="label type-text">Instagram</div>
+                <a href="https://www.instagram.com/mikha_charkviani/" target="_blank" class="type-text">
+                    @mikha_charkviani </a>
+
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../script.js"></script>
+
+    <script src="../animation.js"></script>
+</body>
+
+</html>

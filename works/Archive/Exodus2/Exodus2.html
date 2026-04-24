@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../../assets/Photos/icon.PNG" type="image/png">
+    <title>Exodus</title>
+
+    <style>
+        @import url(../../../sames.css);
+
+        body {
+            color: white !important;
+        }
+
+        @media (max-width:768px) {
+            #bgVideo {
+                object-position: 70% !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../../../index.html">Home</a></li>
+            <li><a href="../../../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../../../works/Current/Current.html">Current</a></li>
+                    <li><a href="../../../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../../../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../../../Lab/Lab.html">Lab</a></li>
+            <li><a href="../../../Books/Books.html">Books</a></li>
+            <li><a href="../../../Press/Press.html">Press</a></li>
+            <li><a href="../../../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <!-- VIDEO -->
+    <video autoplay muted loop id="bgVideo">
+        <source src="Exodus2Pics/Exodus Background.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="content">
+
+        <h1 class="type-text">Exodus</h1>
+        <p class="subtitle type-text">Open Space | Visual and Performing Art Centre</p>
+
+        <p class="type-text">Premiere: 06.05.2023</p>
+
+        <section>
+            <h2 class="type-text">About</h2>
+            <p class="type-text">
+                “Exodus / გამოსვლა” is a documentary performance where people of different backgrounds, fields and
+                groups tell their personal stories.
+                The project unites approximately 100 participants across 10 performances.
+            </p>
+
+            <p class="type-text">
+                Each performance includes up to 10 speakers, making every evening unique and unrepeatable.
+                The play treats society and everyday life as theatrical material.
+            </p>
+
+            <p class="type-text">
+                The aim is to give space to citizens, observe their experiences, and construct a vivid present-day
+                portrait of collective memory and lived reality.
+            </p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Credits</h2>
+            <p class="type-text">Direction: Mikheil Charkviani</p>
+            <p class="type-text">Assistants: Giga Datiashvili, Anna Jibladze</p>
+            <p class="type-text">Composer: Erekle Getsadze</p>
+            <p class="type-text">Piano: Kesa Ghaghanidze</p>
+            <p class="type-text">Students’ Choir: Theatre-Studio “Et Cetera”</p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Photos</h2>
+
+            <div class="slider">
+                <button class="prev">←</button>
+
+                <div class="slides">
+                    <img src="Exodus2Pics/1.JPG" class="active">
+                    <img src="Exodus2Pics/2.JPG">
+                    <img src="Exodus2Pics/3.JPG">
+                    <img src="Exodus2Pics/4.JPG">
+                    <img src="Exodus2Pics/5.JPG">
+                    <img src="Exodus2Pics/6.JPG">
+                </div>
+
+                <button class="next">→</button>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="../../../script.js"></script>
+
+    <script src="../../../animation.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books</title>
+    <link rel="icon" href="../assets/Photos/icon.PNG" type="image/png">
+    <style>
+        @import url(../sames.css);
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: black;
+            color: #eaeaea;
+            font-family: regular !important;
+        }
+
+        .content {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.7;
+        }
+
+        h1 {
+            font-size: 52px;
+            margin-bottom: 40px;
+            letter-spacing: 2px;
+            font-family: bold;
+        }
+
+        .year {
+            font-size: 22px;
+            opacity: 0.6;
+            margin-top: 40px;
+            margin-bottom: 10px;
+        }
+
+        .book-title {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.2);
+            margin: 30px 0;
+        }
+
+        .type-text {
+            white-space: normal;
+            overflow: hidden;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .image-section {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 15px;
+            margin: 40px 0;
+            align-items: center;
+            justify-items: center;
+            /* ეს არის ერთადერთი ცვლილება */
+            max-height: 400px;
+        }
+
+        .image-section img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 2px;
+            transition: transform 0.5s ease, filter 0.5s ease;
+        }
+
+        .image-section img:hover {
+            transform: scale(1.02);
+            filter: brightness(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .image-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../works/Current/Current.html">Current</a></li>
+                    <li><a href="../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../Lab/Lab.html">Lab</a></li>
+            <li><a href="../Books/Books.html">Books</a></li>
+            <li><a href="../Press/Press.html">Press</a></li>
+            <li><a href="../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <div class="content">
+
+        <h1>Books</h1>
+
+        <!-- 2025 -->
+        <div class="section">
+
+            <p class="year type-text">2025</p>
+
+            <p class="type-text">HOW TO SURVIVE A DICTATORSHIP</p>
+            <p class="type-text">A GUIDE</p>
+
+            <p class="type-text">Annotation:</p>
+
+            <p class="type-text">Mikheil Charkviani’s “How to Survive a Dictatorship” is a documentary text at the
+                boundary between poetry and prose, written amidst the backdrop of the repressions taking place in
+                Georgia. It warns the reader of the dictatorship that is likely to follow and the difficulties that will
+                accompany it. It presents the lessons that world history has taught us, the knowledge of those who have
+                fought against the regime, and a vision of what awaits those who surrender to it.</p>
+
+            <p class="type-text">The author distills dictatorship and its destructive nature down to its everyday
+                aspects, its routine elements. He asserts that oppression and injustice affect everyone, regardless of
+                how submissive a person is, regardless of whether they are supportive of the regime, regardless of
+                whether they choose to avoid the political process altogether and live only within the confines of their
+                own life.</p>
+
+            <p class="type-text">This is a guide for anyone who fights, who believes, who sees the future and is willing
+                to sacrifice their life for what they believe in.</p>
+
+            <p class="type-text">Despite sowing nihilism, fear, and hopelessness at first glance, it does not seek to
+                acclimate the reader to this crisis. On the contrary, it teaches them how to survive at a time and in a
+                place where one's circumstances of living become so absurd as to make it seem that the struggle has lost
+                all its power and meaning.</p>
+
+            <p class="type-text">What can serve as the impetus for survival in circumstances like these? How do you
+                oppose a system that is far more powerful than you? At what point will you admit to yourself that you've
+                lost?</p>
+
+            <p class="type-text">If you are willing to pose painful questions about the future, this text will provide a
+                clear and concise answer as to how to survive a dictatorship.</p>
+        </div>
+
+        <div class="image-section">
+            <img src="BooksPhotos/2024.webp" alt="Book Image 1" style="max-height: 400px;">
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- 2024 -->
+        <div class="section">
+
+            <p class="year type-text">2024</p>
+
+            <p class="type-text">EXODUS | გამოსვლა</p>
+
+            <p class="type-text">Annotation:</p>
+
+            <p class="type-text">This is the first publication of "Exodus" as a book. The documentary-style show
+                consisting of these informally told stories was staged in 2022 at Open Space - Centre for Visual and
+                performing arts by director Mikheil Charkviani. None of the performances in the show, which took place
+                over 10 days, have been performed since. The project included close to 100 stories, more than 40 of
+                which have been included in this book.</p>
+
+            <p class="type-text">These personal stories, told by Georgian nationals, deal with the pivotal social,
+                political, and cultural phenomena of the 1990s to 2000s, both within the country and outside it,
+                phenomena that shaped modern Georgia as a nation in important ways.</p>
+
+            <p class="type-text">The events described in this book, events which often manifested as trauma and which
+                had lasting effects across generations, describe not only specific people and their experiences but also
+                the country's recent past and present.</p>
+
+            <p class="type-text">Through these texts, the reader will come to know such crucial episodes in Georgian
+                history as April 9, 1989, and April 9, 1991; the War in Abkhazia, the Civil War, and the August War; the
+                Rose Revolution of 2003; the demonstrations broken up on May 26 and July 5.</p>
+
+            <p class="type-text">The reader will share in the experiences of emigration, the violation of workers'
+                rights, becoming a refugee in one's own country, the pain of losing others and of losing oneself.</p>
+
+            <p class="type-text">Exodus is a broken narrative, at times fragmentary, at times lacking a conclusion,
+                oftentimes distressing, but the reader will find that the theme that runs most prominently through this
+                anthology of documentary prose is that of faith in the future.</p>
+
+        </div>
+
+        <div class="image-section">
+            <img src="BooksPhotos/2025.jpg" alt="Book Image 2" style="max-height: 350px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;">
+        </div>
+
+    </div>
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

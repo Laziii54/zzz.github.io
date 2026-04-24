@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab</title>
+    <link rel="icon" href="../assets/Photos/icon.PNG" type="image/png">
+
+    <style>
+        @import url(../sames.css);
+        @import url(../style.css);
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: regular;
+            color: black !important;
+        }
+
+        #menu.show {
+            left: 0;
+        }
+
+        .workshop-list {
+            margin-top: 20px;
+            padding-left: 20px;
+            list-style: disc;
+        }
+
+        .workshop-list li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BURGER -->
+    <div id="menuBtn">☰</div>
+
+    <!-- MENU -->
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../works/Current/Current.html">Current</a></li>
+                    <li><a href="../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../Lab/Lab.html">Lab</a></li>
+            <li><a href="../Books/Books.html">Books</a></li>
+            <li><a href="../Press/Press.html">Press</a></li>
+            <li><a href="../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <h1>Lab</h1>
+
+        <section>
+            <h2>Practice</h2>
+
+            <p class="type-text">
+                Mikheil Charkviani leads workshops in documentary theatre, developing a practice that works with lived
+                experience as material.
+            </p>
+
+            <p class="type-text">
+                Participants do not begin with characters or predefined texts. They work with their own environment,
+                memory, and perception.
+            </p>
+
+            <p class="type-text">
+                The process focuses on structure rather than narration, emphasizing editing, composition, and
+                construction.
+            </p>
+
+            <p class="type-text">
+                His training includes physical work based on biomechanics, using the body as a tool for precision and
+                expression.
+            </p>
+
+            <p class="type-text">
+                Fragments from everyday life are translated into performative forms, avoiding confession in favor of
+                form.
+            </p>
+        </section>
+
+        <section>
+            <h2>Workshops</h2>
+
+            <ul class="workshop-list">
+                <li class="type-text">2023 — “I - Theatre Material”, Wiener Festwochen, Vienna</li>
+                <li class="type-text">2023 — Documentary Theatre Workshop, Open Space, Tbilisi</li>
+                <li class="type-text">2022 — Documentary Theatre Workshop for Actors, Yerevan</li>
+                <li class="type-text">2021 — Documentary Theatre Workshop, Tbilisi</li>
+                <li class="type-text">2018 — “City as Material for Theatre Text”, New Drama Festival, Tbilisi</li>
+            </ul>
+
+        </section>
+
+    </div>
+
+    <script>
+        // MENU OPEN/CLOSE
+        const menuBtn = document.getElementById("menuBtn");
+        const menu = document.getElementById("menu");
+
+        menuBtn.onclick = () => {
+            menu.classList.toggle("show");
+        };
+
+        // SUBMENU (mobile click)
+        document.querySelectorAll(".has-sub").forEach(item => {
+            item.addEventListener("click", () => {
+                const submenu = item.querySelector(".submenu");
+                submenu.classList.toggle("open");
+            });
+        });
+
+
+    </script>
+
+</body>
+
+</html>

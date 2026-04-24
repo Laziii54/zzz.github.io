@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../../assets/Photos/icon.PNG" type="image/png">
+    <title>Exodus</title>
+
+    <style>
+        @import url(../../../sames.css);
+
+        body {
+            color: white !important;
+        }
+
+        @media (max-width:768px) {
+            #bgVideo {
+                object-position: 10% !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../../../index.html">Home</a></li>
+            <li><a href="../../../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../../../works/Current/Current.html">Current</a></li>
+                    <li><a href="../../../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../../../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../../../Lab/Lab.html">Lab</a></li>
+            <li><a href="../../../Books/Books.html">Books</a></li>
+            <li><a href="../../../Press/Press.html">Press</a></li>
+            <li><a href="../../../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <!-- VIDEO -->
+    <video autoplay muted loop id="bgVideo">
+        <source src="Exodus1Pics/Exodus Wien.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="content">
+
+        <h1 class="type-text">Exodus</h1>
+        <p class="subtitle type-text">Wiener Festwochen</p>
+
+        <p class="type-text">Premiere: 09.06.2023</p>
+
+        <section>
+            <h2 class="type-text">About</h2>
+            <p class="type-text">
+                Over 100 interviews were conducted in Georgia, revealing the consequences of war through individual
+                testimonies.
+                Carefully condensed, these texts focus on the search for language to express lived experience.
+            </p>
+
+            <p class="type-text">
+                Invited by Wiener Festwochen, the project expands in Vienna with 15 additional testimonies,
+                placing documentary practice in the center of a peaceful European context.
+            </p>
+
+            <p class="type-text">
+                Over three evenings, participants speak about war, displacement, work, and fragile everyday life—
+                exposing how conflict continues to shape identity long after it ends.
+            </p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Credits</h2>
+            <p class="type-text">Direction: Mikheil Charkviani</p>
+            <p class="type-text">Music: Erekle Getsadze</p>
+            <p class="type-text">Dramaturgy: Laura Andreß</p>
+            <p class="type-text">Assistants: Ana Gurgenidze, Anna Jibladze</p>
+            <p class="type-text">Original Production: Open Space – Centre for Visual & Performing Arts</p>
+            <p class="type-text">Vienna Production: Wiener Festwochen</p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Cast</h2>
+            <p class="type-text">15 Vienna-based participants</p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Photos</h2>
+
+            <div class="slider">
+                <button class="prev">←</button>
+
+                <div class="slides">
+                    <img src="Exodus1Pics/1.jpeg" class="active">
+                    <img src="Exodus1Pics/2.jpeg">
+                    <img src="Exodus1Pics/3.jpeg">
+                </div>
+
+                <button class="next">→</button>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="../../../script.js"></script>
+
+    <script src="../../../animation.js"></script>
+
+</body>
+
+</html>

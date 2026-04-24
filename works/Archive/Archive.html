@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../assets/Photos/icon.PNG" type="image/png">
+    <title>Archive</title>
+
+    <style>
+        @import url(../../sames.css);
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: black;
+            overflow: hidden;
+            font-family: regular !important;
+        }
+
+        /* 🎬 WRAPPER */
+        .carousel {
+            width: 80vw;
+            height: 100vh;
+            margin: 0 auto;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            position: relative;
+        }
+
+        /* TRACK */
+        .track {
+            display: flex;
+            gap: 30px;
+            overflow: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* TILE */
+        .tile {
+            width: calc((80vw - 60px) / 3);
+            height: 400px;
+
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            text-decoration: none;
+            color: white;
+
+            transition: 0.5s ease;
+        }
+
+        /* 📱 RESPONSIVE */
+        @media (max-width: 900px) {
+            .tile {
+                width: calc((80vw - 30px) / 2);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .tile {
+                width: 80vw;
+            }
+        }
+
+        .tile video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+            filter: brightness(0.6);
+            transition: 0.5s ease;
+        }
+
+        .tile::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+        }
+
+        .title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            letter-spacing: 3px;
+            font-size: 15px;
+            z-index: 2;
+        }
+
+        .name {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            font-size: 12px;
+            opacity: 0.7;
+            z-index: 2;
+        }
+
+        .tile:hover {
+            transform: scale(1.04);
+        }
+
+        .tile:hover video {
+            transform: scale(1.1);
+            filter: brightness(0.85);
+        }
+
+        /* ARROWS */
+        .nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: transparent !important;
+            border: none;
+            font-size: 40px;
+            cursor: pointer;
+            opacity: 0.6;
+            z-index: 10;
+        }
+
+        .nav:hover {
+            opacity: 1;
+        }
+
+        .prev {
+            left: -10px;
+        }
+
+        .next {
+            right: -10px;
+        }
+
+        @media (max-width:1100px) {
+            .tile video {
+                object-position: 70% center;
+            }
+        }
+
+        @media (max-width:560px) {
+
+            .track,
+            button {
+                margin-bottom: 100px !important;
+            }
+
+            .title {
+                letter-spacing: 1px;
+                font-size: 15px;
+            }
+
+            .prev {
+                left: 0px;
+                top: 350px;
+            }
+
+            .next {
+                right: 0px;
+                top: 350px;
+            }
+        }
+
+        @media (max-width:300px) {
+            .title {
+                letter-spacing: 1px;
+                font-size: 15px;
+            }
+
+            .prev {
+                left: 0px;
+            }
+
+            .next {
+                right: 0px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="carousel">
+
+        <button class="nav prev">&#10094;</button>
+
+        <div class="track">
+
+            <a href="Mud/Mud.html" class="tile">
+                <video autoplay muted loop>
+                    <source src="Mud/MUDPics/MUD Background.mp4" type="video/mp4">
+                </video>
+                <div class="title">MUD</div>
+            </a>
+
+            <a href="LoveAndInformation/LoveAndInformation.html" class="tile">
+                <video autoplay muted loop>
+                    <source src="LoveAndInformation/LoveAndInformationPics/Love and Information Background.mp4">
+                </video>
+                <div class="title">Love and Information</div>
+            </a>
+
+            <a href="DyingAsCountry/DyingAsCountry.html" class="tile">
+                <video autoplay muted loop>
+                    <source src="DyingAsCountry/DyingAsCountryPics/Dying as a Country Background.mp4">
+                </video>
+                <div class="title">Dying as a Country</div>
+            </a>
+
+            <a href="Exodus1/Exodus1.html" class="tile">
+                <video autoplay muted loop>
+                    <source src="Exodus1/Exodus1Pics/Exodus Wien.mp4">
+                </video>
+                <div class="title">Exodus</div>
+            </a>
+
+            <a href="Exodus2/Exodus2.html" class="tile">
+                <video autoplay muted loop>
+                    <source src="Exodus2/Exodus2Pics/Exodus Background.mp4">
+                </video>
+                <div class="title">Exodus</div>
+            </a>
+
+            <a href="Bunker/Bunker.html" class="tile">
+                <video autoplay muted loop>
+                    <source src="Bunker/BunkerPics/Bunker Background.mp4">
+                </video>
+                <div class="title">Bunker</div>
+            </a>
+
+        </div>
+
+        <button class="nav next">&#10095;</button>
+
+    </div>
+
+    <script>
+        const track = document.querySelector('.track');
+        const tiles = document.querySelectorAll('.tile');
+
+        function getTileWidth() {
+            return tiles[0].offsetWidth + 30;
+        }
+
+        let index = 0;
+        let autoSlide;
+        let isDown = false;
+        let isInteracting = false;
+        let startX;
+        let scrollStart;
+
+        function goToIndex(i) {
+            index = i;
+
+            track.scrollTo({
+                left: i * getTileWidth(),
+                behavior: "smooth"
+            });
+        }
+
+        function startAuto() {
+            clearInterval(autoSlide);
+
+            autoSlide = setInterval(() => {
+                if (isInteracting) return;
+
+                index++;
+
+                let visible = window.innerWidth < 600 ? 1 : window.innerWidth < 900 ? 2 : 3;
+
+                if (index > tiles.length - visible) {
+                    index = 0;
+                }
+
+                goToIndex(index);
+
+            }, 2500);
+        }
+
+        startAuto();
+
+        document.querySelector('.next').onclick = () => {
+            let visible = window.innerWidth < 600 ? 1 : window.innerWidth < 900 ? 2 : 3;
+
+            index++;
+            if (index > tiles.length - visible) index = 0;
+
+            goToIndex(index);
+        };
+
+        document.querySelector('.prev').onclick = () => {
+            let visible = window.innerWidth < 600 ? 1 : window.innerWidth < 900 ? 2 : 3;
+
+            index--;
+            if (index < 0) index = tiles.length - visible;
+
+            goToIndex(index);
+        };
+
+        track.addEventListener('mousedown', (e) => {
+            isDown = true;
+            isInteracting = true;
+            track.style.scrollBehavior = "auto";
+            clearInterval(autoSlide);
+
+            startX = e.pageX;
+            scrollStart = track.scrollLeft;
+        });
+
+        track.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+
+            const walk = e.pageX - startX;
+            track.scrollLeft = scrollStart - walk;
+        });
+
+        track.addEventListener('mouseup', endDrag);
+        track.addEventListener('mouseleave', endDrag);
+
+        function endDrag() {
+            isDown = false;
+
+            track.style.scrollBehavior = "smooth";
+
+            index = Math.round(track.scrollLeft / getTileWidth());
+
+            goToIndex(index);
+
+            isInteracting = false;
+            startAuto();
+        }
+
+        track.addEventListener('touchstart', (e) => {
+            isInteracting = true;
+            clearInterval(autoSlide);
+
+            startX = e.touches[0].pageX;
+            scrollStart = track.scrollLeft;
+        });
+
+        track.addEventListener('touchmove', (e) => {
+            const walk = e.touches[0].pageX - startX;
+            track.scrollLeft = scrollStart - walk;
+        });
+
+        track.addEventListener('touchend', () => {
+            index = Math.round(track.scrollLeft / getTileWidth());
+
+            goToIndex(index);
+
+            isInteracting = false;
+            startAuto();
+        });
+
+        window.addEventListener("resize", () => {
+            goToIndex(index);
+        });
+    </script>
+
+</body>
+
+</html>

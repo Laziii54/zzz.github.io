@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikheil Charkviani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <video autoplay muted loop id="bgVideo">
+        <source src="assets/Videos/WEB1.mp4" type="video/mp4">
+    </video>
+
+    <div id="overlay"></div>
+
+    <!-- SOUND BUTTON -->
+    <button id="soundBtn" style="
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 9999;
+        padding: 10px 15px;
+        background: transparent;
+        color: white;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        font-family: serif;
+    ">🔇 </button>
+
+    <div id="intro">
+        <div class="intro-box">
+            <p class="SizeBig" style="color: white;">russia is a terrorist state</p>
+            <button id="enterBtn">YES</button>
+        </div>
+    </div>
+
+    <div id="menuBtn" style="color: white;">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="works/Current/Current.html">Current</a></li>
+                    <li><a href="works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="Lab/Lab.html">Lab</a></li>
+            <li><a href="Books/Books.html">Books</a></li>
+            <li><a href="Press/Press.html">Press</a></li>
+            <li><a href="Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <script>
+        const video = document.getElementById("bgVideo");
+        const btn = document.getElementById("soundBtn");
+
+        btn.addEventListener("click", () => {
+            video.muted = !video.muted;
+            btn.textContent = video.muted ? "🔇" : "🔊";
+        });
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

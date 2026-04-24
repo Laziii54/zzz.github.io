@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../assets/Photos/icon.PNG" type="image/png">
+    <title>Upcoming</title>
+
+    <style>
+        @import url(../../sames.css);
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #dadada;
+            color: black;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            line-height: 1.7;
+            animation: fadeIn 1s ease;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+            font-family: bold;
+            color: black !important;
+        }
+
+        p {
+            font-family: regular;
+            color: black !important;
+        }
+
+        .season {
+            margin-bottom: 50px;
+        }
+
+        .project {
+            margin-bottom: 40px;
+        }
+
+        .theatre {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .title {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .author {
+            opacity: 0.7;
+        }
+
+        .divider {
+            margin: 25px 0;
+            height: 1px;
+            background: black;
+            opacity: 0.2;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../../works/Current/Current.html">Current</a></li>
+                    <li><a href="../../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../../Lab/Lab.html">Lab</a></li>
+            <li><a href="../../Books/Books.html">Books</a></li>
+            <li><a href="../../Press/Press.html">Press</a></li>
+            <li><a href="../../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <div class="logo">Mikheil Charkviani</div>
+
+    <div class="content">
+
+        <h1 class="type-text">2026–27 Season:</h1>
+
+        <div class="project">
+            <p class="theatre type-text">Hessisches Staatstheater Wiesbaden</p>
+            <p class="title type-text">The Trial</p>
+            <p class="author type-text">By Franz Kafka</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="project">
+            <p class="theatre type-text">Münchner Kammerspiele</p>
+            <p class="title type-text">Anarchy in Bayern</p>
+            <p class="author type-text">By Rainer Werner Fassbinder</p>
+        </div>
+
+    </div>
+
+    <script src="../../script.js"></script>
+
+    <script src="../../animation.js"></script>
+</body>
+
+</html>

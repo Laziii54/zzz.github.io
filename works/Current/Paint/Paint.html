@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../../assets/Photos/icon.PNG" type="image/png">
+    <title>Paint</title>
+
+    <style>
+        @import url(../../../sames.css);
+
+        @media (max-width: 768px) {
+            #bgVideo {
+                object-position: 80% center;
+            }
+        }
+
+        .grid img:nth-child(5) {
+            grid-column: span 2;
+        }
+
+        body {
+            color: white !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../../../index.html">Home</a></li>
+            <li><a href="../../../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../../../works/Current/Current.html">Current</a></li>
+                    <li><a href="../../../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../../../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../../../Lab/Lab.html">Lab</a></li>
+            <li><a href="../../../Books/Books.html">Books</a></li>
+            <li><a href="../../../Press/Press.html">Press</a></li>
+            <li><a href="../../../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <video autoplay muted loop id="bgVideo">
+        <source src="PaintPhotos/Paint Background.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="content">
+
+        <h1 class="type-text">Paint</h1>
+
+        <p class="subtitle type-text">
+            by Mikheil Charkviani<br>
+            German translation by Rachel Gratzfeld
+        </p>
+
+        <p class="type-text">Theater Krefeld und Mönchengladbach</p>
+        <p class="type-text">Premiere: 21. April 2026</p>
+
+        <section>
+            <h2 class="type-text">About</h2>
+            <p class="type-text">
+                In this theatre project, part of the series Non-European Theatre, Georgian theatre maker Mikheil
+                Charkviani reflects on his experiences as a political activist during a time of major social
+                transformation in his home country.
+            <p class="type-text">
+                The work engages with both existential and artistic questions: How can an individual make themselves
+                heard within an overpowering system?
+                Is it justified—or necessary—to defend democracy with violence when it is being systematically
+                dismantled? </p>
+            <p class="type-text">What can an artistic perspective contribute in this context, and how can art become an
+                effective force?
+            </p><br><br>
+            <p class="type-text">Together with four performers from Gemeinschaftstheater, Charkviani developed the
+                material for FARBE
+                through a collective process.
+                Personal experiences of everyday resistance played a central role.
+                The research was expanded through conversations with activists, including members of local environmental
+                groups in the Niederrhein region, focusing on their experiences of protest and resistance.
+            </p><br><br>
+            <p class="type-text">The result is a sequence of ten interconnected scenes revolving around resistance,
+                performed by four
+                actors.</p>
+            </p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Credits</h2>
+            <p class="type-text">Direction / Text: Mikheil Charkviani</p>
+            <p class="type-text">Set & Costumes: Till Kuhnert</p>
+            <p class="type-text">Composition: Erekle Getsadze</p>
+            <p class="type-text">Dramaturgy: Thomas Blockhaus</p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Cast</h2>
+            <p class="type-text">Kristina Gorjanowa</p>
+            <p class="type-text">Esther Keil</p>
+            <p class="type-text">Adrian Linke</p>
+            <p class="type-text">Nicolas Schwarzbürger</p>
+        </section>
+
+        <section>
+            <h2 class="type-text">Photos</h2>
+
+            <div class="slider">
+                <button class="prev">←</button>
+
+                <div class="slides">
+                    <img src="PaintPhotos/1.jpg" class="active">
+                    <img src="PaintPhotos/2.jpg">
+                    <img src="PaintPhotos/3.jpg">
+                    <img src="PaintPhotos/4.jpg">
+                    <img src="PaintPhotos/5.jpg">
+                    <img src="PaintPhotos/6.jpg">
+                    <img src="PaintPhotos/7.jpg">
+                </div>
+
+                <button class="next">→</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="../../../script.js"></script>
+</body>
+
+</html>

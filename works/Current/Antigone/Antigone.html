@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../../assets/Photos/icon.PNG" type="image/png">
+    <title>Antigone</title>
+
+    <style>
+        @import url(../../../sames.css);
+
+        * {
+            color: white !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../../../index.html">Home</a></li>
+            <li><a href="../../../About/about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../../../works/Current/Current.html">Current</a></li>
+                    <li><a href="../../../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../../../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../../../Lab/Lab.html">Lab</a></li>
+            <li><a href="../../../Books/Books.html">Books</a></li>
+            <li><a href="../../../Press/Press.html">Press</a></li>
+            <li><a href="../../../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+    <!-- 🎥 VIDEO -->
+    <video autoplay muted loop id="bgVideo">
+        <source src="AntigonePhotos/ANTIGONE BACKGROUND.mp4" type="video/mp4">
+    </video>
+
+    <!-- 🔲 DARK -->
+    <div class="overlay"></div>
+
+    <!-- 📄 CONTENT -->
+    <div class="content">
+
+        <h1>Antigone</h1>
+        <p class="subtitle">Tragedy after Sophocles by Roland Schimmelpfennig</p>
+
+        <p class="type-text">Hessisches Staatstheater Wiesbaden</p>
+        <p class="type-text">Premiere: 24.10.2025</p>
+
+        <section>
+            <h2>About</h2>
+            <p class="type-text">
+                The war between the brothers Polyneices and Eteocles leads to a deep division in Thebes...
+            </p>
+        </section>
+
+        <section>
+            <h2>Credits</h2>
+            <p class="type-text">Direction, Set Design, Video: Mikheil Charkviani</p>
+            <p class="type-text">Costumes: Bettina Kirmair</p>
+            <p class="type-text">Composition: Erekle Getsadze</p>
+        </section>
+
+        <section>
+            <h2>Cast</h2>
+            <p class="type-text">Antigone: Tabea Buser</p>
+            <p class="type-text">Creon: Martin Plass</p>
+        </section>
+
+        <section>
+            <h2>Photos</h2>
+
+            <div class="slider">
+                <button class="prev">←</button>
+
+                <div class="slides">
+                    <img src="AntigonePhotos/1.jpg" class="active">
+                    <img src="AntigonePhotos/2.jpg">
+                    <img src="AntigonePhotos/3.jpg">
+                    <img src="AntigonePhotos/4.jpg">
+                    <img src="AntigonePhotos/5.jpg">
+                    <img src="AntigonePhotos/6.jpg">
+                    <img src="AntigonePhotos/7.jpg">
+                </div>
+
+                <button class="next">→</button>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const texts = document.querySelectorAll(".type-text");
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    typeText(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.25
+        });
+
+        texts.forEach(el => observer.observe(el));
+
+        function typeText(el) {
+            const fullText = el.textContent.trim();
+            el.textContent = "";
+
+            let i = 0;
+
+            const speed = 10;
+
+            function typing() {
+                if (i < fullText.length) {
+                    el.textContent += fullText[i];
+                    i++;
+
+                    setTimeout(() => {
+                        requestAnimationFrame(typing);
+                    }, speed);
+                }
+            }
+
+            typing();
+        }
+    </script>
+
+    <script src="../../../script.js"></script>
+</body>
+
+</html>

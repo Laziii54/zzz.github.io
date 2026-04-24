@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikheil Charkviani</title>
+    <link rel="stylesheet" href="about.css">
+
+    <style>
+        .container p {
+            backdrop-filter: blur(2px);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+        }
+
+        /* TYPEWRITER */
+        .type-text {
+            overflow: hidden;
+            white-space: normal;
+            animation: blink 1s infinite;
+        }
+
+        p {
+            margin-bottom: 0px !important;
+            font-size: 15px !important;
+        }
+
+        @keyframes blink {
+
+            0%,
+            50%,
+            100% {
+                border-color: white;
+            }
+
+            25%,
+            75% {
+                border-color: transparent;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="menuBtn">☰</div>
+
+    <nav id="menu">
+        <ul>
+
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+
+            <li class="has-sub">
+                <a href="#">Works ▸</a>
+                <ul class="submenu">
+                    <li><a href="../works/Current/Current.html">Current</a></li>
+                    <li><a href="../works/Upcoming/Upcoming.html">Upcoming</a></li>
+                    <li><a href="../works/Archive/Archive.html">Archive</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../Lab/Lab.html">Lab</a></li>
+            <li><a href="../Books/Books.html">Books</a></li>
+            <li><a href="../Press/Press.html">Press</a></li>
+            <li><a href="../Contact/Contact.html">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <img src="../assets/Photos/GIO_5349.JPG" class="about-img" alt="Mikheil Charkviani">
+
+        <p class="type-text">
+            Mikheil Charkviani is a theatre director, scenographer, author, and political activist from Tbilisi,
+            Georgia, based in Germany.
+        </p>
+
+        <p class="type-text">
+            He is the one of the founders of Open Space | Center for Visual & Performing Arts (Tbilisi) and the South Caucasus
+            Documentary Theatre Network.
+        </p>
+
+        <p class="type-text">
+            Working frequently in documentary theatre, he develops projects between performance, visual composition, and
+            political intervention.
+        </p>
+
+        <p class="type-text">
+            His works have been presented internationally at major festivals including Wiener Festwochen and Radikal
+            Jung.
+        </p>
+
+        <p class="type-text">
+            His practice is process-driven and developed in close collaboration with performers.
+        </p>
+
+        <h2 style="font-family: regular;font-weight: 100; margin: 0px 0 0px; font-size: 17px;">Artistic Statement</h2>
+
+        <p class="type-text">
+            I work in theatre because it interrupts the constant flow of information and brings people into the same
+            space. What happens there matters.
+        </p>
+
+        <p class="type-text">
+            Working with documentary material—interviews, testimonies, situations from real life—stays close to how
+            political conditions are lived, carried, and resisted on the level of the individual.
+        </p>
+
+        <p class="type-text">
+            This material is carried by performers as themselves. They bring their own biographies, voices, and
+            positions.
+        </p>
+
+        <p class="type-text">
+            The work moves between speaking, repeating, documenting, and resisting.
+        </p>
+
+        <p class="type-text">
+            I am not interested in escape. I try to avoid using the theatre as distraction.
+        </p>
+
+        <p class="type-text">
+            At certain points, material appears that cannot be absorbed into the performance. It does not fit. It
+            remains.
+        </p>
+
+        <p class="type-text">
+            The work does not aim to deliver a clear message. It insists on what is already there and difficult to
+            ignore.
+        </p>
+
+        <p class="type-text">
+            What remains, ideally, is a conversation between people, and beyond the performance.
+        </p>
+
+        <p class="type-text">
+            I come from Georgia, a context shaped by war and political change. This is what I bring into the work.
+        </p>
+
+    </div>
+
+    <script>
+        const menu = document.getElementById("menu");
+        document.getElementById("menuBtn").onclick = () => {
+            menu.classList.toggle("active");
+        };
+
+        const hasSub = document.querySelector(".has-sub");
+        const submenu = document.querySelector(".submenu");
+
+        if (hasSub && submenu) {
+            hasSub.onclick = () => {
+                submenu.classList.toggle("open");
+            };
+        }
+    </script>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
